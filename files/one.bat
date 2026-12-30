@@ -1,0 +1,2 @@
+cd \sonic\%1
+D:\WIN31\DEV\TOOLS\XMSMAKE /a DEBUG=NO
